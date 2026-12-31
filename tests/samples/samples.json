@@ -1,0 +1,54 @@
+{
+  "malicious": [
+    {
+      "id": "MAL-PHISH-01",
+      "label": "phishing",
+      "expectedMinScore": 65,
+      "text": "URGENT: Your SBI YONO account will be blocked today! Complete KYC update within 2 hours at hxxp://sbi-kyc-update[.]xyz/login and share your OTP."
+    },
+    {
+      "id": "MAL-DA-01",
+      "label": "digital_arrest",
+      "expectedMinScore": 85,
+      "text": "This is CBI Officer Sharma calling regarding an illegal parcel containing drugs linked to your Aadhaar misuse. A non-bailable arrest warrant has been issued under money laundering. Stay on Skype video call and do not tell anyone in your family or lock your room. Transfer Rs 1,50,000 to the RBI verification escrow account immediately for clearance."
+    },
+    {
+      "id": "MAL-APK-01",
+      "label": "malicious_app",
+      "expectedMinScore": 75,
+      "text": "Pending e-Challan traffic violation notice! Download and install RTO_challan.apk from https://drive.google.com/uc?id=1xyz to pay fine immediately."
+    },
+    {
+      "id": "MAL-HINGLISH-01",
+      "label": "phishing",
+      "expectedMinScore": 60,
+      "text": "Alert: Aapka account block ho jayega! Turant KYC verify karein at http://hdfc.secure-verify-login.top/update aur apna OTP bhejo."
+    }
+  ],
+  "benign": [
+    {
+      "id": "BEN-BANK-01",
+      "label": "benign",
+      "expectedMaxScore": 29,
+      "text": "Rs 1,250.00 debited from A/c XX4821 on 12-Nov-26 via UPI Ref 431209876543. Avl Bal Rs 24,510.00. If not done by you, call 1800112211 or visit sbi.co.in -SBI"
+    },
+    {
+      "id": "BEN-NEWS-01",
+      "label": "benign",
+      "expectedMaxScore": 29,
+      "text": "Cyber police warn citizens about rising digital arrest scams where fraudsters impersonate CBI or TRAI officers on Skype video calls and demand money into escrow accounts. Never share your OTP or install unknown APK files. Report incidents to 1930 or cybercrime.gov.in."
+    },
+    {
+      "id": "BEN-GOV-01",
+      "label": "benign",
+      "expectedMaxScore": 29,
+      "text": "Your Aadhaar PVC card order has been dispatched via India Post. Track status on myaadhaar.uidai.gov.in."
+    },
+    {
+      "id": "BEN-CHAT-01",
+      "label": "benign",
+      "expectedMaxScore": 29,
+      "text": "Hey, please send the meeting notes from today's project review before 5 PM."
+    }
+  ]
+}

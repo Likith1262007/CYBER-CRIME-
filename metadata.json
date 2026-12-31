@@ -1,0 +1,6 @@
+{
+  "name": "CyberShield Awareness Platform",
+  "description": "Privacy-first browser tool that analyzes suspicious messages, URLs, and app lures for phishing, digital arrest scams, and malicious APKs with explainable risk scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
